@@ -1,0 +1,11 @@
+~/Documents/Github/COMPAS_MG/src/COMPAS --number-of-systems=100000 \
+--initial-mass-function-min=5 --initial-mass-function-max=150 \
+--metallicity=0.02 --common-envelope-alpha=1 \
+--initial-mass-function=UNIFORM \
+--kick-magnitude-distribution=MAXWELLIAN \
+--remnant-mass-prescription=FRYER2012 \
+--fryer-supernova-engine=DELAYED \
+--kick-magnitude-sigma-CCSN-BH=200 \
+--kick-magnitude-sigma-CCSN-NS=200 \
+--emit-gravitational-radiation=true \
+--power-param=0.9
