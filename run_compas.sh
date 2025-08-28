@@ -8,4 +8,4 @@
 --kick-magnitude-sigma-CCSN-BH=200 \
 --kick-magnitude-sigma-CCSN-NS=200 \
 --emit-gravitational-radiation=true \
---power-param=0.9
+--power-param=0.5
